@@ -3,7 +3,7 @@ Welcome to the CS5590PythonFall2017 wiki!
 
 ![](https://github.com/moqbulapece/CS5590PythonFall2017/blob/master/Lab_1_assignment/tas1_SS.PNG)
 Link of the code
-[Link of the code](https://github.com/moqbulapece/CS5590PythonFall2017/tree/master/Lab_1_assignment)
+
 
 2. The Screenshot of the code and output of Task_2
 https://github.com/moqbulapece/CS5590PythonFall2017/commit/d2acebd4a0104e78d51171015528476d65923b33
