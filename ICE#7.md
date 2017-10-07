@@ -1,1 +1,1 @@
-ff
+[Python Code](https://github.com/moqbulapece/CS5590PythonFall2017/blob/master/ICE_7/ICE_7.py)
