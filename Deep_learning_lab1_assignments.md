@@ -1,4 +1,5 @@
 **Introduction: **
+
 Logistic regression is used to find the probability of event=Success and event=Failure. In Logistic regression the dependent variable is binary (0/ 1, True/ False, Yes/ No) in nature. Logistic regression mainly used to train various image processing systems.
 
 **Objectives:**
