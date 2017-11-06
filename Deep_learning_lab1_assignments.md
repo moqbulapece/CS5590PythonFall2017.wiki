@@ -3,11 +3,12 @@ Logistic regression is used to find the probability of event=Success and event=F
 
 **Objectives:**
 Logistic regression is a well-known classification algorithm with a nice probabilistic interpretation that can be used to predict discrete values.
-Approaches/Methods:
+
+****Approaches/Methods:****
 
 To train image processing systems the MNIST database (Mixed National Institute of Standards and Technology database) is used. It is a database of handwritten digits. Each image is 28 x 28 pixels, flatten to be a 1-d tensor of size 784. Tensor-Flow Learn has a script that lets us load the MNIST dataset and divide it into train set, validation set, and test set.
 
-**Workflow:**
+******Workflow:******
 
  Step 1: Read in data
  Step 2: Define parameters for the model
