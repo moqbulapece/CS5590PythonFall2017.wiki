@@ -20,3 +20,21 @@ To train image processing systems the MNIST database (Mixed National Institute o
 **The codes in Python:**
 [codes](https://github.com/moqbulapece/CS5590PythonFall2017/blob/master/Deep_learning_lab1_assignments/logis_regression.py)
 
+**Datasets:**
+
+The MNIST database (Mixed National Institute of Standards and Technology database) is used here
+
+**Parameters:**
+
+Here learning rate is defined as 0.01, size of batch  is  127 and take  20 epochs
+
+**Evaluation:**
+
+Here I achieved the accuracy of 91.32% after 20 epochs
+
+**Conclusion:**
+
+By increasing learning rate and epochs we can increase the accuracy. 
+
+
+
