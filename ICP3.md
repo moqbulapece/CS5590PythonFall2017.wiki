@@ -8,4 +8,11 @@ Tensorboard(graphs):
 
 Tensorboard(loss):
 
+![](https://github.com/moqbulapece/CS5590PythonFall2017/blob/master/tensorboard(loss).PNG)
+
+
 Tensorboard(histogramloss):
+
+![](https://github.com/moqbulapece/CS5590PythonFall2017/blob/master/tensorboard(histogram).PNG)
+
+
