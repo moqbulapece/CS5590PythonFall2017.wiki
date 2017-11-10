@@ -1,4 +1,5 @@
 Output & different graphs: before changing the parameters:
+Output:
 ![Output#1](https://github.com/moqbulapece/CS5590PythonFall2017/blob/master/result%231.PNG)
 
 Tensorboard(graphs):
@@ -16,6 +17,7 @@ Tensorboard(histogramloss):
 ![](https://github.com/moqbulapece/CS5590PythonFall2017/blob/master/tensorboard(histogram).PNG)
 
 **Output and graphs: after changing the following parameters**
+
 NUM_SAMPLED = 58
 LEARNING_RATE = 0.9
 
