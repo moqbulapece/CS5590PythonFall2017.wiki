@@ -1,4 +1,4 @@
-
+Output & different graphs: before changing the parameters:
 ![Output#1](https://github.com/moqbulapece/CS5590PythonFall2017/blob/master/result%231.PNG)
 
 Tensorboard(graphs):
